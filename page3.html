@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Memories</title>
+
+<style>
+body{
+background:#ffd6e0;
+overflow:hidden;
+text-align:center;
+font-family:Arial;
+}
+
+.heart{
+position:absolute;
+color:red;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh)}
+100%{transform:translateY(-10vh)}
+}
+
+button{
+margin-top:200px;
+padding:12px 25px;
+font-size:18px;
+border:none;
+background:#ff4d6d;
+color:white;
+border-radius:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Some Memories Still Float Around ❤️</h2>
+
+<a href="page4.html">
+<button>Next</button>
+</a>
+
+<script>
+for(let i=0;i<30;i++){
+let heart=document.createElement("div");
+heart.innerHTML="❤️";
+heart.className="heart";
+heart.style.left=Math.random()*100+"%";
+heart.style.fontSize=Math.random()*20+20+"px";
+heart.style.animationDuration=Math.random()*3+3+"s";
+document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>

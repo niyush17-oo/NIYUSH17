@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Question</title>
+
+<style>
+body{
+text-align:center;
+font-family:Arial;
+margin-top:150px;
+background:#ffe4ec;
+}
+
+button{
+padding:12px 25px;
+margin:10px;
+font-size:18px;
+border:none;
+border-radius:20px;
+}
+
+#yes{
+background:#ff4d6d;
+color:white;
+}
+
+#no{
+background:gray;
+color:white;
+position:absolute;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Would you talk to me for 2 minutes? 🙂</h2>
+
+<a href="page6.html">
+<button id="yes">Yes</button>
+</a>
+
+<button id="no">No</button>
+
+<script>
+let no=document.getElementById("no");
+
+no.addEventListener("mouseover",()=>{
+no.style.left=Math.random()*80+"%";
+no.style.top=Math.random()*80+"%";
+});
+</script>
+
+</body>
+</html>

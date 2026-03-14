@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mini Game</title>
+
+<style>
+body{
+text-align:center;
+font-family:Arial;
+background:#fff0f5;
+}
+
+#heart{
+font-size:60px;
+position:absolute;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Catch the Heart ❤️</h2>
+
+<div id="heart">❤️</div>
+
+<script>
+let heart=document.getElementById("heart");
+
+heart.onclick=function(){
+alert("You caught it 🙂");
+window.location="page5.html";
+}
+
+setInterval(()=>{
+heart.style.left=Math.random()*80+"%";
+heart.style.top=Math.random()*80+"%";
+},1000);
+</script>
+
+</body>
+</html>
